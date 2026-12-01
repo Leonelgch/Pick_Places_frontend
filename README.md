@@ -1,6 +1,6 @@
 # React_Assignment_2
 
-Repositorio del assignment 2: Pagina de Pick-Places con React
+Repositorio frontend del assignment 2: Pagina de Pick-Places con React
 # COMPONENTE Usuarios
 
 Propiedades ==> id, onSelectUser, isSelected, username.
